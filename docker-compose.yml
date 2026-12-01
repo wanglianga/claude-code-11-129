@@ -1,0 +1,8 @@
+services:
+  lan-lab-bench:
+    build: .
+    image: lan-lab-bench:1.0.0
+    container_name: lan-lab-bench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
